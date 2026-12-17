@@ -171,7 +171,7 @@ python -m pytest -v
 
 B.E. Artificial Intelligence and Data Science
 
-GitHub: [YOUR_GITHUB_PROFILE](https://github.com/Darsha0018)
+GitHub: [MY_GITHUB_PROFILE](https://github.com/Darsha0018)
 
 ---
 
